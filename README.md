@@ -1,6 +1,6 @@
 # shofly
 
-A new Flutter project.
+Application for controling warming systems in home.
 
 ## Getting Started
 
